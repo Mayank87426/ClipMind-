@@ -1,0 +1,6 @@
+[server]
+# Avoid scanning transformers/torch (hundreds of lazy imports) on every reload
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false
